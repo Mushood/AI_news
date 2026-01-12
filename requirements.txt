@@ -1,0 +1,55 @@
+# Django framework
+Django>=5.2.8,<6.0
+
+# HTML parsing
+beautifulsoup4>=4.12.0
+
+# Selenium for scraping
+selenium>=4.15.0
+
+# ChromeDriver automation
+webdriver-manager>=4.0.0
+
+# LLM / embeddings / RAG
+langchain
+langchain-core
+langchain-community
+langchain-ollama
+langgraph
+ollama
+chromadb
+sentence-transformers
+tiktoken
+
+# Web search and scraping
+googlesearch-python>=1.2.3
+httpx>=0.24.0
+
+# Hugging Face
+transformers>=4.35.0
+torch>=2.0.0
+accelerate>=0.24.0
+huggingface-hub>=0.19.0
+
+# Image generation (Stable Diffusion XL)
+diffusers>=0.19.0
+safetensors>=0.3.0
+invisible-watermark>=0.2.0
+Pillow>=10.0.0
+
+# PDF & DOCX parsing
+pypdf2
+python-docx
+beautifulsoup4
+tiktoken
+
+# Celery for asynchronous task processing
+celery>=5.3.0
+redis>=5.0.0
+
+# Elasticsearch for search and indexing
+elasticsearch>=8.0.0
+elasticsearch-dsl>=8.0.0
+
+# Pinecone for vector database
+pinecone>=3.0.0

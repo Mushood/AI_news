@@ -1,0 +1,13 @@
+/venv
+db.sqlite3
+csv_export/
+chromadb/
+datawatch.sql
+datawatch/__pycache__/
+news/__pycache__/
+crawl/__pycache__/
+news/management/__pycache__/
+news/management/commands/__pycache__/
+crawl/management/commands/__pycache__/
+news/migrations/__pycache__/
+crawl/migrations/__pycache__/
